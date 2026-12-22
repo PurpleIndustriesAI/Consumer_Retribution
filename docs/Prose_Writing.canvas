@@ -44,6 +44,15 @@
       "y": 460,
       "width": 360,
       "height": 180
+    },
+    {
+      "id": "plain_escalation_email",
+      "type": "file",
+      "file": "docs/PLAIN_ESCALATION_EMAIL.md",
+      "x": 0,
+      "y": 240,
+      "width": 360,
+      "height": 180
     }
   ],
   "edges": [
@@ -66,6 +75,11 @@
       "id": "edge_formal_escalation",
       "fromNode": "guide",
       "toNode": "formal_escalation"
+    },
+    {
+      "id": "edge_plain_escalation_email",
+      "fromNode": "guide",
+      "toNode": "plain_escalation_email"
     }
   ]
 }

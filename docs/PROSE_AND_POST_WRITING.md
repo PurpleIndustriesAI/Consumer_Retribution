@@ -39,6 +39,8 @@ Keep important facts and one concrete remedy in view. “Please confirm whether 
 
 Check the chosen account or community scope and current composer rules only before an authorized manual action. Do not hunt for personal profiles or invite pile ons, coordinated outreach, duplicate cross posting or mass reposting. Do not include faces, names, contact details, identifiers, exact locations, original attachments, source links containing account access, or indirect details that identify a person. If public disclosure is uncertain, use text only or keep the draft private. Do not label photo or transcript material as attached unless the authorized exact item is actually present.
 
+For a concise private email, use [plain escalation email](PLAIN_ESCALATION_EMAIL.md) to confirm the authorized role, state one remedy, and label the requested reply date.
+
 For a full private service escalation, use the [formal escalation guide](FORMAL_ESCALATION.md) for numbered remedies, matched cost terms, provider records and a written decision.
 
 ## 5. Gate updates on a real change

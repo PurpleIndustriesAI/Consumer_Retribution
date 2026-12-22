@@ -27,6 +27,6 @@ Open source tools for preparing a factual consumer complaint draft, reviewing ev
 
 The tools are separate components. Privacy Rights is a documented design only. The support companion runs a synthetic state reducer; it has no live account, I/O, or durable storage. This repository does not bundle an automatic adapter, live contact capability, a native installer or a verified deployment. Simulations and examples are wholly synthetic. A local stage cannot authenticate an approver and is never a public clearance. For compatibility, versioned data identifiers retain their original names.
 
-[MIT License](LICENSE) · [Dependency notice](NOTICE.md) · [Qwen4 35B implementation guide](docs/Qwen4_35B.md) · [Agent skill](skills/Consumer_Retribution/SKILL.md) · [Prose and post writing](docs/PROSE_AND_POST_WRITING.md) · [Formal escalation](docs/FORMAL_ESCALATION.md) · [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
+[MIT License](LICENSE) · [Dependency notice](NOTICE.md) · [Qwen4 35B implementation guide](docs/Qwen4_35B.md) · [Agent skill](skills/Consumer_Retribution/SKILL.md) · [Prose and post writing](docs/PROSE_AND_POST_WRITING.md) · [Plain escalation email](docs/PLAIN_ESCALATION_EMAIL.md) · [Formal escalation](docs/FORMAL_ESCALATION.md) · [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 
 [Individual Notice of Claim review](docs/FORMAL_NOTICE_REVIEW.md): distinguish a governed dispute notice from ordinary support, verify version and timing, then build a private individual draft.

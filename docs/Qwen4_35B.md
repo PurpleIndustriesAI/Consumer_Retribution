@@ -12,6 +12,8 @@ Authoring model: Astra 6.2.
 
 For a formal escalation use [the exact writing guide](FORMAL_ESCALATION.md) and [agent skill](../skills/Formal_Escalation/SKILL.md). Keep chronology and active effort distinct, compare only like cost periods, and ask for itemized remedies and a written response. Remain in draft mode.
 
+For a concise private complaint, use [plain escalation email](PLAIN_ESCALATION_EMAIL.md). Check the authorized role, record only supported facts, request one remedy, and label any reply date the author chose. Hold an uncertain address or date. Stay in draft mode.
+
 Use [message size rejection](SMTP_BOUNCE_SIZE_REVIEW.md) as a neutral delivery readback case. Hold the retry, record the confirmed recipient failure separately from CC and request exact changed draft review.
 
 For a formal dispute notice, distinguish the ordinary support route from the contract specific route. Use [individual notice review](FORMAL_NOTICE_REVIEW.md) and its [fictional case](examples/SYNTHETIC_NOTICE_REVIEW.md). Confirm effective agreement, customer class, disputed facts, invoice math and timing triggers separately. Hold real account data and documents in the claimant's private workspace. Verify the exact draft with the claimant; do not contact, file or browse their case.

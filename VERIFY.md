@@ -12,4 +12,6 @@ Synthetic acceptance verifies custody and stage boundaries, renderer formatting,
 
 The [SMTP size rejection fixture](docs/SMTP_BOUNCE_SIZE_REVIEW.md) is documentation only. Its neutral checks cover one failed recipient, unknown CC delivery, differentiating generic policy from size rejection, and no automatic retry. It is not a live SMTP or delivery test.
 
+The [plain escalation email](docs/PLAIN_ESCALATION_EMAIL.md) has six static drafting checks and one fictional example. Review the role, opening, remedy, evidence, reply date and draft only boundary. This verifies documentation scope, not delivery.
+
 The [individual notice acceptance checks](docs/FORMAL_NOTICE_CHECKS.md) add nine static reading cases and a fictional invoice calculation. They preserve private identifiers, scoped route review, distinct requested and legal dates and a draft only workflow.
