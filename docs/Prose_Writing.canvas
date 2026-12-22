@@ -35,6 +35,15 @@
       "y": 0,
       "width": 360,
       "height": 180
+    },
+    {
+      "id": "formal_escalation",
+      "type": "file",
+      "file": "docs/Formal_Escalation.canvas",
+      "x": 1640,
+      "y": 460,
+      "width": 360,
+      "height": 180
     }
   ],
   "edges": [
@@ -52,6 +61,11 @@
       "id": "edge_workflow",
       "fromNode": "guide",
       "toNode": "workflow"
+    },
+    {
+      "id": "edge_formal_escalation",
+      "fromNode": "guide",
+      "toNode": "formal_escalation"
     }
   ]
 }

@@ -39,6 +39,8 @@ Keep important facts and one concrete remedy in view. “Please confirm whether 
 
 Check the chosen account or community scope and current composer rules only before an authorized manual action. Do not hunt for personal profiles or invite pile ons, coordinated outreach, duplicate cross posting or mass reposting. Do not include faces, names, contact details, identifiers, exact locations, original attachments, source links containing account access, or indirect details that identify a person. If public disclosure is uncertain, use text only or keep the draft private. Do not label photo or transcript material as attached unless the authorized exact item is actually present.
 
+For a full private service escalation, use the [formal escalation guide](FORMAL_ESCALATION.md) for numbered remedies, matched cost terms, provider records and a written decision.
+
 ## 5. Gate updates on a real change
 
 Compare the current documented or reported event set with the last reviewed factual record for the same case. A response, actual correction, service restoration, newly documented posting, or a substantive factual correction can justify a draft update. A new title, tighter prose, another platform, extra tags, evidence reorder, unconfirmed estimate, or another copy of the same receipt cannot justify a repost. Do not infer that the prior draft was published. If earlier public wording was materially wrong, prepare a specific correction for the original audience; do not quietly repeat the inaccurate statement elsewhere.

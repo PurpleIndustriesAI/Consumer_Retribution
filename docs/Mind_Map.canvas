@@ -89,6 +89,24 @@
       "y": 460,
       "width": 335,
       "height": 170
+    },
+    {
+      "id": "formal_escalation",
+      "type": "file",
+      "file": "docs/Formal_Escalation.canvas",
+      "x": 1640,
+      "y": 460,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "formal_notice",
+      "type": "file",
+      "file": "docs/FORMAL_NOTICE_REVIEW.md",
+      "x": 2050,
+      "y": 460,
+      "width": 335,
+      "height": 170
     }
   ],
   "edges": [
@@ -136,6 +154,16 @@
       "id": "edge_privacy",
       "fromNode": "home",
       "toNode": "privacy"
+    },
+    {
+      "id": "edge_formal_escalation",
+      "fromNode": "home",
+      "toNode": "formal_escalation"
+    },
+    {
+      "id": "edge_formal_notice",
+      "fromNode": "formal_escalation",
+      "toNode": "formal_notice"
     }
   ]
 }

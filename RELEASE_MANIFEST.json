@@ -1,7 +1,7 @@
 {
   "schema": "consumer_retribution_source_review.v1",
   "project": "Consumer Retribution",
-  "version": "0.1.0-rc2",
+  "version": "0.1.0-rc2-docs3",
   "model": "Astra 6.2",
   "license": "MIT",
   "components": [
@@ -63,7 +63,8 @@
       "WA",
       "CA"
     ],
-    "jurisdiction_directory_entries": 56
+    "jurisdiction_directory_entries": 56,
+    "formal_notice_static_review_checks": 9
   },
   "files": [
     {
@@ -108,8 +109,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2879,
-      "sha256": "b0ca6cd7586c19259f0a95d412c2d6a36543a762de52f1841135c61479bffcb5"
+      "bytes": 3185,
+      "sha256": "29c2981a51c79e49349e609dca67eb622464ed54fc480c46f2721782f5dceb7b"
     },
     {
       "path": "ROLLBACK.md",
@@ -128,43 +129,83 @@
     },
     {
       "path": "VERIFY.md",
-      "bytes": 1003,
-      "sha256": "cdf61e88332a3242b16e16037429958bbe0979b68ee47dcc72f2c8f25c435f8f"
+      "bytes": 1536,
+      "sha256": "1fd00728d085e2048b3958227fa0b7fe2cebdf2c7a2d1fa021039f5f28de93f9"
+    },
+    {
+      "path": "docs/FORMAL_ESCALATION.md",
+      "bytes": 7064,
+      "sha256": "4e0ae32b52a1e4050489ce008eb090722ec8d9bb46d4a29be17618c17f627b7b"
+    },
+    {
+      "path": "docs/FORMAL_ESCALATION_CHECKS.md",
+      "bytes": 2796,
+      "sha256": "f19a5cb3b9b8324394d8e2641e61b482d07fe8fa92320aa19cc2e5b221fdec34"
+    },
+    {
+      "path": "docs/FORMAL_NOTICE_CHECKS.md",
+      "bytes": 1969,
+      "sha256": "b53d425af5c59d495033c7a4a24e43e57b78a617d631bff982c076e7fbcb0554"
+    },
+    {
+      "path": "docs/FORMAL_NOTICE_REVIEW.md",
+      "bytes": 5884,
+      "sha256": "9bce260f262ee18aa4a6cc3110cf506ca77496eafcc6f98103a3e9d58bb20e25"
+    },
+    {
+      "path": "docs/Formal_Escalation.canvas",
+      "bytes": 2163,
+      "sha256": "3055f84bb9117a2865c1d6ba8aae213646d2d3a542d4d6193d670052734ab998"
     },
     {
       "path": "docs/INDEX.html",
-      "bytes": 2034,
-      "sha256": "f97cd3e398be97b63982e0db842aec8079de36689542c82720e3d947980a4951"
+      "bytes": 2771,
+      "sha256": "8e866822f47a917196d532e710a4fddbd0b98dbd6473413ed07196373e669710"
     },
     {
       "path": "docs/LLM_Wiki.md",
-      "bytes": 1131,
-      "sha256": "6c5c18156c232448690c571345858392e69ef04946572e0da5eac41eae57b8c7"
+      "bytes": 1541,
+      "sha256": "e76ec32611d1009d13adac4cb851e00b542a93c53a56fee3f641654bcf88f3dd"
     },
     {
       "path": "docs/Mind_Map.canvas",
-      "bytes": 2666,
-      "sha256": "eaa159bc6b2e32bd9c879ebce4dd2d4b26830769f80e5afb8fa5534beafd8083"
+      "bytes": 3268,
+      "sha256": "d1d0f1d10ef93b23806ce5efb85958bb2cf76662a49a09247ce2ee939eedc7b3"
     },
     {
       "path": "docs/PROSE_AND_POST_WRITING.md",
-      "bytes": 7848,
-      "sha256": "20547c287440df996bbe25457bd51f4366c1b845eb500b0c49df5d8f3cf37eb7"
+      "bytes": 8028,
+      "sha256": "89c37534112f91bffd2dbf3c1fe463214de170d9bc7f3f670049194c46be7be3"
     },
     {
       "path": "docs/Prose_Writing.canvas",
-      "bytes": 1033,
-      "sha256": "cde466eb1bae347c6b097ba87fb2eb9753458169ff56292c489c5a2944b5778d"
+      "bytes": 1335,
+      "sha256": "24959a3e6968f899c15ee14322fea175518bdf1689f7536246ee40da76405528"
     },
     {
       "path": "docs/Qwen4_35B.md",
-      "bytes": 1930,
-      "sha256": "2764ce8c78560b721e954dbe987fd7dfe4151bee9432ca8f11332eb7dfe3f49d"
+      "bytes": 2912,
+      "sha256": "382904e255a7c4291734f751dfec439be4476e60fe6d42f41ae4029901589e6f"
+    },
+    {
+      "path": "docs/SMTP_BOUNCE_SIZE_REVIEW.md",
+      "bytes": 3262,
+      "sha256": "1fed245224388e3464df4649294053d60002d74dd9813005e648dfe6ac130eec"
     },
     {
       "path": "docs/WORKFLOW.md",
-      "bytes": 2379,
-      "sha256": "79e110db7690843c97689e7ad10f5b398060f49dc504f9a43235fdb731706e01"
+      "bytes": 3112,
+      "sha256": "e04d63090b679d70edd05ec796e6b25891d22c90565abcc900be40456b98dc8d"
+    },
+    {
+      "path": "docs/examples/FORMAL_ESCALATION_EXAMPLES.md",
+      "bytes": 3646,
+      "sha256": "152dc875efeadb5b0e7a85fe855edcb6fd1d5f6e556d069d8df7587e4fc7d24d"
+    },
+    {
+      "path": "docs/examples/SYNTHETIC_NOTICE_REVIEW.md",
+      "bytes": 2343,
+      "sha256": "a21211b9b7d6a12905d7504a67fdd291cb61e10eab47eea2cdf7a8271e8760ca"
     },
     {
       "path": "docs/examples/SYNTHETIC_WRITING_EXAMPLES.md",
@@ -818,13 +859,19 @@
     },
     {
       "path": "skills/Consumer_Retribution_Writing/SKILL.md",
-      "bytes": 1362,
-      "sha256": "2ccf993e2ea35404598ecaef7c4c7789ed587be83d716e24f765531689353d8c"
+      "bytes": 1526,
+      "sha256": "b68e125109f41e6b68f75263bcf0c214eb7fac26f05299d8ec1173c010e6b1a8"
+    },
+    {
+      "path": "skills/Formal_Escalation/SKILL.md",
+      "bytes": 1902,
+      "sha256": "c81453d3542a56103fdaa4df61ae31551718222e7c00053c76929162ff1e0b67"
     },
     {
       "path": "tools/Verify_Source.py",
       "bytes": 3123,
       "sha256": "b6a7004d312d4827646b400d148668ea31c23a4daa5a32a9a32062fb749e612d"
     }
-  ]
+  ],
+  "source_revision_status": "formal escalation, delivery failure and individual notice documentation candidate"
 }

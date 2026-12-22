@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "docs/FORMAL_ESCALATION.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "checks",
+      "type": "file",
+      "file": "docs/FORMAL_ESCALATION_CHECKS.md",
+      "x": 420,
+      "y": 0,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "examples",
+      "type": "file",
+      "file": "docs/examples/FORMAL_ESCALATION_EXAMPLES.md",
+      "x": 0,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "skill",
+      "type": "file",
+      "file": "skills/Formal_Escalation/SKILL.md",
+      "x": 420,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "delivery",
+      "type": "file",
+      "file": "docs/SMTP_BOUNCE_SIZE_REVIEW.md",
+      "x": 840,
+      "y": 260,
+      "width": 360,
+      "height": 190
+    },
+    {
+      "id": "notice",
+      "type": "file",
+      "file": "docs/FORMAL_NOTICE_REVIEW.md",
+      "x": 840,
+      "y": 0,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "notice_checks",
+      "type": "file",
+      "file": "docs/FORMAL_NOTICE_CHECKS.md",
+      "x": 1260,
+      "y": 0,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "notice_example",
+      "type": "file",
+      "file": "docs/examples/SYNTHETIC_NOTICE_REVIEW.md",
+      "x": 1260,
+      "y": 260,
+      "width": 335,
+      "height": 170
+    }
+  ],
+  "edges": [
+    {
+      "id": "path_checks",
+      "fromNode": "guide",
+      "toNode": "checks"
+    },
+    {
+      "id": "path_examples",
+      "fromNode": "guide",
+      "toNode": "examples"
+    },
+    {
+      "id": "path_skill",
+      "fromNode": "guide",
+      "toNode": "skill"
+    },
+    {
+      "id": "path_delivery",
+      "fromNode": "checks",
+      "toNode": "delivery"
+    },
+    {
+      "id": "path_notice",
+      "fromNode": "guide",
+      "toNode": "notice"
+    },
+    {
+      "id": "path_notice_checks",
+      "fromNode": "notice",
+      "toNode": "notice_checks"
+    },
+    {
+      "id": "path_notice_example",
+      "fromNode": "notice",
+      "toNode": "notice_example"
+    }
+  ]
+}

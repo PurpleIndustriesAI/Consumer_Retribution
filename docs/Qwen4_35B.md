@@ -9,3 +9,9 @@ Authoring model: Astra 6.2.
 5. Use [the prose and post writing guide](PROSE_AND_POST_WRITING.md) and [neutral platform examples](examples/SYNTHETIC_WRITING_EXAMPLES.md). Preserve exact literals and hold unchanged facts from creating a new update.
 6. Use the [support operator guide](../modules/Support_Case_Review/Operator_Guide.md) for synthetic receipt and exact approval state checks and the [privacy rights manual](../modules/Privacy_Rights_Design/QWEN.md) for separate official verification. Never infer actual delivery or legal eligibility, and never read or store a secret access ID.
 7. To change source, run [verification](../VERIFY.md), add neutral regression fixtures, maintain the HTML index, mind map and LLM wiki, and add exact model attribution to any new code. Treat each module as separate until an independently reviewed adapter exists. Never claim a native platform or live route passed without the corresponding real acceptance.
+
+For a formal escalation use [the exact writing guide](FORMAL_ESCALATION.md) and [agent skill](../skills/Formal_Escalation/SKILL.md). Keep chronology and active effort distinct, compare only like cost periods, and ask for itemized remedies and a written response. Remain in draft mode.
+
+Use [message size rejection](SMTP_BOUNCE_SIZE_REVIEW.md) as a neutral delivery readback case. Hold the retry, record the confirmed recipient failure separately from CC and request exact changed draft review.
+
+For a formal dispute notice, distinguish the ordinary support route from the contract specific route. Use [individual notice review](FORMAL_NOTICE_REVIEW.md) and its [fictional case](examples/SYNTHETIC_NOTICE_REVIEW.md). Confirm effective agreement, customer class, disputed facts, invoice math and timing triggers separately. Hold real account data and documents in the claimant's private workspace. Verify the exact draft with the claimant; do not contact, file or browse their case.
