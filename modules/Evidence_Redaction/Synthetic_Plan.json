@@ -1,0 +1,39 @@
+{
+  "schema": "evidence_redaction_plan.v1",
+  "evidence_id": "E1",
+  "original_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "crop_rect": [
+    0,
+    0,
+    160,
+    120
+  ],
+  "opaque_masks": [
+    {
+      "rect": [
+        20,
+        20,
+        60,
+        34
+      ],
+      "pad": 8,
+      "reason": "identifier"
+    }
+  ],
+  "body_mosaics": [
+    [
+      5,
+      8,
+      82,
+      94
+    ]
+  ],
+  "preserve_rects": [
+    [
+      85,
+      45,
+      140,
+      85
+    ]
+  ]
+}

@@ -1,0 +1,2 @@
+Open INDEX.html locally after verifying the package.
+No client setup or automated portal access.

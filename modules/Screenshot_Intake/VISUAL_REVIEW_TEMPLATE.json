@@ -1,0 +1,23 @@
+{
+  "schema": "complaint_visual_review.v1",
+  "reviewer_role": "independent_visual_reviewer",
+  "outcome": "pending",
+  "evidence_id": "<exact E identifier>",
+  "original_sha256": "<exact original digest>",
+  "redacted_sha256": "<exact candidate digest>",
+  "plan_sha256": "<exact canonical plan digest>",
+  "checks": {
+    "full_resolution_original_and_candidate": "pending",
+    "before_after_alignment": "pending",
+    "corners_and_mask_edges": "pending",
+    "ascenders_and_descenders": "pending",
+    "rotated_and_enhanced_views": "pending",
+    "reverse_paper_bleed_through": "pending",
+    "body_mosaic_and_post_mosaic_identifier_check": "pending",
+    "phone_ui_and_notifications": "pending",
+    "qr_barcodes_and_account_numbers": "pending",
+    "opaque_rgb_and_metadata": "pending",
+    "meaning_and_required_evidence_text": "pending",
+    "uncertainty_resolved_and_exact_rehash": "pending"
+  }
+}

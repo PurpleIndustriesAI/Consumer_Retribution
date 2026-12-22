@@ -1,0 +1,27 @@
+{
+  "schema": "consumer_route_review_request.v1",
+  "case_id": "C1",
+  "revision": 1,
+  "reviewed_on": "2026-12-22",
+  "venue": "state_consumer",
+  "state": "OR",
+  "state_and_scope_reviewed": true,
+  "account_kind": "consumer",
+  "issue": "billing_service",
+  "goal": "billing_review",
+  "company_route": "none",
+  "company_label": "Example Service",
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "billing",
+      "status": "reported",
+      "day": null,
+      "text": "I asked the company to identify the disputed charge.",
+      "scope": "disputed_item",
+      "evidence_ids": []
+    }
+  ],
+  "documents": [],
+  "prior": null
+}

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "case",
+      "type": "text",
+      "text": "Owner case revision",
+      "x": 0,
+      "y": 0,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "facts",
+      "type": "text",
+      "text": "Evidence and uncertainty",
+      "x": 315,
+      "y": 0,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "review",
+      "type": "text",
+      "text": "Public fact packet",
+      "x": 630,
+      "y": 0,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "media",
+      "type": "text",
+      "text": "Safe derivative and alt text",
+      "x": 0,
+      "y": 175,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "adapt",
+      "type": "text",
+      "text": "Five platform drafts",
+      "x": 315,
+      "y": 175,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "export",
+      "type": "text",
+      "text": "Selected local export only",
+      "x": 630,
+      "y": 175,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "correct",
+      "type": "text",
+      "text": "New evidence invalidates prior review",
+      "x": 0,
+      "y": 350,
+      "width": 285,
+      "height": 130
+    },
+    {
+      "id": "discoverability",
+      "type": "text",
+      "text": "Ethical discovery, human review and duplicate guard",
+      "x": 315,
+      "y": 350,
+      "width": 285,
+      "height": 130
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge0",
+      "fromNode": "case",
+      "toNode": "facts",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge1",
+      "fromNode": "facts",
+      "toNode": "review",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge2",
+      "fromNode": "review",
+      "toNode": "media",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge3",
+      "fromNode": "media",
+      "toNode": "adapt",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge4",
+      "fromNode": "adapt",
+      "toNode": "export",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge5",
+      "fromNode": "export",
+      "toNode": "correct",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_disc",
+      "fromNode": "adapt",
+      "toNode": "discoverability",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ]
+}

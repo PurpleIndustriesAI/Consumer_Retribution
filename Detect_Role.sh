@@ -1,0 +1,2 @@
+#!/bin/sh
+printf '%s\n' 'ROLE=SOURCE_REVIEW' 'HOST_SERVICE=ABSENT' 'PUBLIC_EXPORT=HELD'

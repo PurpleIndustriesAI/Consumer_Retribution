@@ -1,0 +1,141 @@
+{
+  "nodes": [
+    {
+      "id": "home",
+      "type": "file",
+      "file": "README.md",
+      "x": 0,
+      "y": 0,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "workflow",
+      "type": "file",
+      "file": "docs/WORKFLOW.md",
+      "x": 410,
+      "y": 0,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "redaction",
+      "type": "file",
+      "file": "modules/Screenshot_Intake/REDACTION_REVIEW.md",
+      "x": 820,
+      "y": 0,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "composer",
+      "type": "file",
+      "file": "modules/Platform_Compose/LLM_Wiki.md",
+      "x": 0,
+      "y": 230,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "billing",
+      "type": "file",
+      "file": "modules/Billing_Review/README.md",
+      "x": 410,
+      "y": 230,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "verification",
+      "type": "file",
+      "file": "VERIFY.md",
+      "x": 820,
+      "y": 230,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "routes",
+      "type": "file",
+      "file": "modules/Official_Route_Reference/INDEX.html",
+      "x": 0,
+      "y": 460,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "writing",
+      "type": "file",
+      "file": "docs/Prose_Writing.canvas",
+      "x": 410,
+      "y": 460,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "support",
+      "type": "file",
+      "file": "modules/Support_Case_Review/State_Diagrams.html",
+      "x": 820,
+      "y": 460,
+      "width": 335,
+      "height": 170
+    },
+    {
+      "id": "privacy",
+      "type": "file",
+      "file": "modules/Privacy_Rights_Design/INDEX.html",
+      "x": 1230,
+      "y": 460,
+      "width": 335,
+      "height": 170
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_workflow",
+      "fromNode": "home",
+      "toNode": "workflow"
+    },
+    {
+      "id": "edge_redaction",
+      "fromNode": "home",
+      "toNode": "redaction"
+    },
+    {
+      "id": "edge_composer",
+      "fromNode": "home",
+      "toNode": "composer"
+    },
+    {
+      "id": "edge_billing",
+      "fromNode": "home",
+      "toNode": "billing"
+    },
+    {
+      "id": "edge_verification",
+      "fromNode": "home",
+      "toNode": "verification"
+    },
+    {
+      "id": "edge_routes",
+      "fromNode": "home",
+      "toNode": "routes"
+    },
+    {
+      "id": "edge_writing",
+      "fromNode": "home",
+      "toNode": "writing"
+    },
+    {
+      "id": "edge_support",
+      "fromNode": "home",
+      "toNode": "support"
+    },
+    {
+      "id": "edge_privacy",
+      "fromNode": "home",
+      "toNode": "privacy"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "84000abcfe350001",
+      "type": "file",
+      "file": "Evidence_Redaction.md",
+      "x": 0,
+      "y": 0,
+      "width": 460,
+      "height": 255
+    },
+    {
+      "id": "84000abcfe350002",
+      "type": "text",
+      "text": "## What this tool does\n[[Evidence_Redaction#What this tool does]]",
+      "x": -600,
+      "y": -230,
+      "width": 460,
+      "height": 150
+    },
+    {
+      "id": "84000abcfe350003",
+      "type": "text",
+      "text": "## Inspect and plan\n[[Evidence_Redaction#Inspect and plan]]",
+      "x": 600,
+      "y": -230,
+      "width": 460,
+      "height": 150
+    },
+    {
+      "id": "84000abcfe350004",
+      "type": "text",
+      "text": "## Run the local commands\n[[Evidence_Redaction#Run the local commands]]",
+      "x": -600,
+      "y": -20,
+      "width": 460,
+      "height": 150
+    },
+    {
+      "id": "84000abcfe350005",
+      "type": "text",
+      "text": "## If a check fails\n[[Evidence_Redaction#If a check fails]]",
+      "x": 600,
+      "y": -20,
+      "width": 460,
+      "height": 150
+    },
+    {
+      "id": "84000abcfe350006",
+      "type": "text",
+      "text": "## Qwen 4 35B acceptance and handoff\n[[Evidence_Redaction#Qwen 4 35B acceptance and handoff]]",
+      "x": -600,
+      "y": 190,
+      "width": 460,
+      "height": 150
+    },
+    {
+      "id": "84000abcfe350007",
+      "type": "text",
+      "text": "## Environment and limits\n[[Evidence_Redaction#Environment and limits]]",
+      "x": 600,
+      "y": 190,
+      "width": 460,
+      "height": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "84f00abcfe350002",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "left",
+      "toNode": "84000abcfe350002",
+      "toSide": "right"
+    },
+    {
+      "id": "84f00abcfe350003",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "right",
+      "toNode": "84000abcfe350003",
+      "toSide": "left"
+    },
+    {
+      "id": "84f00abcfe350004",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "left",
+      "toNode": "84000abcfe350004",
+      "toSide": "right"
+    },
+    {
+      "id": "84f00abcfe350005",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "right",
+      "toNode": "84000abcfe350005",
+      "toSide": "left"
+    },
+    {
+      "id": "84f00abcfe350006",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "left",
+      "toNode": "84000abcfe350006",
+      "toSide": "right"
+    },
+    {
+      "id": "84f00abcfe350007",
+      "fromNode": "84000abcfe350001",
+      "fromSide": "right",
+      "toNode": "84000abcfe350007",
+      "toSide": "left"
+    }
+  ]
+}

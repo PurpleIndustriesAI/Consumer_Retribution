@@ -1,0 +1,78 @@
+{
+  "schema": "corporate_demand_draft_v1",
+  "company_id": "mock_provider_a",
+  "channel_id": "mock_provider_a_mobile",
+  "service": "demo_mobile",
+  "jurisdiction": "DEMO_REGION",
+  "audience": "private_company",
+  "scope_reviewed": true,
+  "billing_month": "2026-12",
+  "invoice_ref": "I1",
+  "invoice_date": "2026-12-10",
+  "issue": "duplicate_charge",
+  "remedy": "itemized_review",
+  "requested_reply_by": "2027-01-05",
+  "evidence": [
+    {
+      "company_id": "mock_provider_a",
+      "service": "demo_mobile",
+      "billing_month": "2026-12",
+      "invoice_ref": "I1",
+      "id": "E1",
+      "type": "provider_invoice",
+      "verification": "owner_source_compared",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "visibility": "private_original"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "entry_ref": "L1",
+      "kind": "charge",
+      "status": "verified",
+      "subject": "service",
+      "date": "2026-12-10",
+      "amount_minor": 2450,
+      "evidenceIds": [
+        "E1"
+      ]
+    },
+    {
+      "id": "F2",
+      "entry_ref": "L2",
+      "kind": "charge",
+      "status": "verified",
+      "subject": "service",
+      "date": "2026-12-10",
+      "amount_minor": 2450,
+      "evidenceIds": [
+        "E1"
+      ]
+    },
+    {
+      "id": "F3",
+      "entry_ref": "L3",
+      "kind": "credit_pending",
+      "status": "claimed",
+      "subject": "service",
+      "date": "2026-12-12",
+      "amount_minor": 2450,
+      "evidenceIds": []
+    }
+  ],
+  "source_rows": [
+    {
+      "entry_ref": "L1",
+      "evidence_id": "E1",
+      "row_number": 1,
+      "verification": "owner_compared_canonical_source_row"
+    },
+    {
+      "entry_ref": "L2",
+      "evidence_id": "E1",
+      "row_number": 2,
+      "verification": "owner_compared_canonical_source_row"
+    }
+  ]
+}

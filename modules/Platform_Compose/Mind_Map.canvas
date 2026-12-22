@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "LLM_Wiki.md",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 220
+    },
+    {
+      "id": "compose",
+      "type": "file",
+      "file": "Platform_Compose.mjs",
+      "x": 450,
+      "y": 0,
+      "width": 380,
+      "height": 220
+    },
+    {
+      "id": "tests",
+      "type": "file",
+      "file": "Platform_Compose.test.mjs",
+      "x": 0,
+      "y": 290,
+      "width": 380,
+      "height": 220
+    },
+    {
+      "id": "evidence",
+      "type": "file",
+      "file": "Example_Neutral_Request.json",
+      "x": 450,
+      "y": 290,
+      "width": 380,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "fromNode": "guide",
+      "toNode": "compose",
+      "label": "One platform draft preview"
+    },
+    {
+      "id": "b",
+      "fromNode": "guide",
+      "toNode": "tests",
+      "label": "Neutral local regressions"
+    },
+    {
+      "id": "c",
+      "fromNode": "evidence",
+      "toNode": "compose",
+      "label": "Exact original row and compatible exhibit role"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "wiki",
+      "type": "file",
+      "file": "LLM_Wiki.md",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 230
+    },
+    {
+      "id": "states",
+      "type": "file",
+      "file": "State_Directory.html",
+      "x": 430,
+      "y": 0,
+      "width": 380,
+      "height": 230
+    },
+    {
+      "id": "manual",
+      "type": "file",
+      "file": "Form_States.md",
+      "x": 860,
+      "y": 0,
+      "width": 380,
+      "height": 230
+    },
+    {
+      "id": "code",
+      "type": "file",
+      "file": "Consumer_Routes.mjs",
+      "x": 430,
+      "y": 290,
+      "width": 380,
+      "height": 230
+    },
+    {
+      "id": "tests",
+      "type": "file",
+      "file": "Consumer_Routes.test.mjs",
+      "x": 860,
+      "y": 290,
+      "width": 380,
+      "height": 230
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "fromNode": "wiki",
+      "toNode": "states",
+      "label": "Choose authoritative where to look"
+    },
+    {
+      "id": "b",
+      "fromNode": "wiki",
+      "toNode": "code",
+      "label": "One private review route"
+    },
+    {
+      "id": "c",
+      "fromNode": "manual",
+      "toNode": "code",
+      "label": "Pause and confirm before repeat"
+    },
+    {
+      "id": "d",
+      "fromNode": "code",
+      "toNode": "tests",
+      "label": "Neutral projects only"
+    }
+  ]
+}

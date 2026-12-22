@@ -1,0 +1,2 @@
+Documentation only. No host install, posting command or data collection is supplied.
+On an isolated checkout use python -B Verify_Review.py.

@@ -1,0 +1,2 @@
+# Verified synthetic test version. Review the exact wheel and advisories before use.
+Pillow==13.0.0

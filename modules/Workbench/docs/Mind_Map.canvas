@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "draft",
+      "type": "file",
+      "file": "README.md",
+      "x": 0,
+      "y": 0,
+      "width": 380,
+      "height": 180
+    },
+    {
+      "id": "facts",
+      "type": "file",
+      "file": "examples/Example_Request.json",
+      "x": 470,
+      "y": 0,
+      "width": 340,
+      "height": 180
+    },
+    {
+      "id": "verify",
+      "type": "file",
+      "file": "docs/Receipts.md",
+      "x": 0,
+      "y": 270,
+      "width": 400,
+      "height": 200
+    },
+    {
+      "id": "export",
+      "type": "text",
+      "text": "Exact private stage. Verify draft and plan digests; local attestations remain unverified.",
+      "x": 500,
+      "y": 270,
+      "width": 350,
+      "height": 190
+    },
+    {
+      "id": "hold",
+      "type": "text",
+      "text": "Public export held pending separate authenticated owner approval for the exact draft and evidence.",
+      "x": 1000,
+      "y": 270,
+      "width": 320,
+      "height": 190
+    },
+    {
+      "id": "checks",
+      "type": "file",
+      "file": "docs/Regression_Log.md",
+      "x": 0,
+      "y": 560,
+      "width": 380,
+      "height": 160
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "fromNode": "facts",
+      "toNode": "draft"
+    },
+    {
+      "id": "b",
+      "fromNode": "draft",
+      "toNode": "verify"
+    },
+    {
+      "id": "c",
+      "fromNode": "verify",
+      "toNode": "export"
+    },
+    {
+      "id": "d",
+      "fromNode": "verify",
+      "toNode": "hold"
+    },
+    {
+      "id": "e",
+      "fromNode": "checks",
+      "toNode": "verify"
+    }
+  ]
+}

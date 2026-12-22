@@ -1,0 +1,1 @@
+No host service. Use a disposable local source copy and run python -B tools/Verify_Source.py. Keep real case data outside the repository.

@@ -1,0 +1,174 @@
+{
+  "schema": "corporate_public_contacts_v1",
+  "rows": [
+    {
+      "channel_id": "mock_provider_a_mobile",
+      "org": "mock_provider_a",
+      "organization": "Example Provider A",
+      "role": "Synthetic billing review desk",
+      "kind": "company_support",
+      "companies": [
+        "mock_provider_a"
+      ],
+      "services": [
+        "demo_mobile"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": "https://provider-a.example.invalid/review",
+      "source_url": "https://provider-a.example.invalid/documentation",
+      "published_phone": "212-555-0100",
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_provider_a_wireline",
+      "org": "mock_provider_a",
+      "organization": "Example Provider A",
+      "role": "Synthetic billing review desk",
+      "kind": "company_support",
+      "companies": [
+        "mock_provider_a"
+      ],
+      "services": [
+        "demo_wireline"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": "https://provider-a.example.invalid/review",
+      "source_url": "https://provider-a.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_provider_a_enterprise",
+      "org": "mock_provider_a",
+      "organization": "Example Provider A",
+      "role": "Synthetic billing review desk",
+      "kind": "company_portal",
+      "companies": [
+        "mock_provider_a"
+      ],
+      "services": [
+        "demo_enterprise"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": "https://provider-a.example.invalid/review",
+      "source_url": "https://provider-a.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_provider_b_residential",
+      "org": "mock_provider_b",
+      "organization": "Example Provider B",
+      "role": "Synthetic billing review desk",
+      "kind": "company_support",
+      "companies": [
+        "mock_provider_b"
+      ],
+      "services": [
+        "demo_home_internet",
+        "demo_home_phone"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": "https://provider-b.example.invalid/review",
+      "source_url": "https://provider-b.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_provider_b_small_business",
+      "org": "mock_provider_b",
+      "organization": "Example Provider B",
+      "role": "Synthetic billing review desk",
+      "kind": "company_support",
+      "companies": [
+        "mock_provider_b"
+      ],
+      "services": [
+        "demo_small_business"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": null,
+      "source_url": "https://provider-b.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "pending",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_agency_general_intake",
+      "org": "mock_agency",
+      "organization": "Example Consumer Office",
+      "role": "Synthetic billing review desk",
+      "kind": "agency_form",
+      "companies": [
+        "mock_provider_a",
+        "mock_provider_b"
+      ],
+      "services": [
+        "demo_mobile",
+        "demo_wireline",
+        "demo_enterprise",
+        "demo_home_internet",
+        "demo_home_phone",
+        "demo_small_business"
+      ],
+      "jurisdiction": "DEMO_NATIONAL",
+      "url": "https://agency.example.invalid/review",
+      "source_url": "https://agency.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_regional_consumer_intake",
+      "org": "mock_regional_consumer",
+      "organization": "Example Regional Consumer Office",
+      "role": "Synthetic billing review desk",
+      "kind": "agency_form",
+      "companies": [
+        "mock_provider_b"
+      ],
+      "services": [
+        "demo_home_internet",
+        "demo_home_phone"
+      ],
+      "jurisdiction": "DEMO_REGION",
+      "url": "https://regional-consumer.example.invalid/review",
+      "source_url": "https://regional-consumer.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    },
+    {
+      "channel_id": "mock_regional_landline_intake",
+      "org": "mock_regional_utility",
+      "organization": "Example Regional Utility Office",
+      "role": "Synthetic billing review desk",
+      "kind": "agency_form",
+      "companies": [
+        "mock_provider_b"
+      ],
+      "services": [
+        "demo_home_phone"
+      ],
+      "jurisdiction": "DEMO_REGION",
+      "url": "https://regional-utilities.example.invalid/review",
+      "source_url": "https://regional-utilities.example.invalid/documentation",
+      "published_phone": null,
+      "verification_status": "verified_public_role",
+      "checked_on_utc": "2026-12-22",
+      "applicability": "Synthetic fixture. No real recipient, entitlement, or filing route."
+    }
+  ],
+  "deadline_sources": []
+}

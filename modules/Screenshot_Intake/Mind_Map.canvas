@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "type": "file",
+      "file": "START_HERE.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "custody",
+      "type": "file",
+      "file": "OPERATOR.md",
+      "x": 420,
+      "y": 0,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "redaction",
+      "type": "file",
+      "file": "REDACTION_REVIEW.md",
+      "x": 840,
+      "y": 0,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "template",
+      "type": "file",
+      "file": "VISUAL_REVIEW_TEMPLATE.json",
+      "x": 0,
+      "y": 250,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "checks",
+      "type": "file",
+      "file": "VERIFY.md",
+      "x": 420,
+      "y": 250,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "handoff",
+      "type": "file",
+      "file": "Qwen4_35B.md",
+      "x": 840,
+      "y": 250,
+      "width": 360,
+      "height": 185
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "start",
+      "toNode": "custody"
+    },
+    {
+      "id": "e1",
+      "fromNode": "custody",
+      "toNode": "redaction"
+    },
+    {
+      "id": "e2",
+      "fromNode": "redaction",
+      "toNode": "template"
+    },
+    {
+      "id": "e3",
+      "fromNode": "template",
+      "toNode": "checks"
+    },
+    {
+      "id": "e4",
+      "fromNode": "checks",
+      "toNode": "handoff"
+    }
+  ]
+}

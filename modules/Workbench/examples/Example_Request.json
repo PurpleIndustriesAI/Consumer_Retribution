@@ -1,0 +1,22 @@
+{
+  "schema": "complaint_draft_request.v2",
+  "platform": "reddit",
+  "title": "Request for a service charge review",
+  "organization": "Example Service",
+  "facts": [
+    {
+      "status": "claimed",
+      "text": "I reported that my service stopped working.",
+      "date": "2026-01-02",
+      "evidenceIds": []
+    },
+    {
+      "status": "estimated",
+      "text": "The interruption lasted about a day.",
+      "date": null,
+      "evidenceIds": []
+    }
+  ],
+  "remedy": "Please review the charge and provide an itemized written response.",
+  "evidence": []
+}

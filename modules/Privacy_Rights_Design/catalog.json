@@ -1,0 +1,34 @@
+{
+  "status": "private_design_only",
+  "architecture_commit": "c91e3b31bab1463c6e178965f6981d2fe906f00e",
+  "tags": [
+    "privacy",
+    "rights_request",
+    "registry",
+    "official_source",
+    "manual_review",
+    "synthetic",
+    "complaints",
+    "social_media"
+  ],
+  "paths": {
+    "START_HERE.md": "Start and prominent limits",
+    "REVIEW.md": "Pinned architecture source review",
+    "AUTHORITY.md": "Jurisdictions and authorities",
+    "DESIGN.md": "Workflow, complaints and social media",
+    "QWEN.md": "Qwen implementation",
+    "ACCEPTANCE.json": "Synthetic acceptance cases",
+    "VERIFY.md": "Verification",
+    "ROLLBACK.md": "Rollback",
+    "RCA.md": "Root cause and decision",
+    "HOST_COMMAND.txt": "Host",
+    "CLIENT_COMMAND.txt": "Client",
+    "Detect_Role.sh": "Linux role output",
+    "Detect_Role.ps1": "Windows role output",
+    "verify.py": "Offline integrity check",
+    "Wiki/Home.md": "WeKnora style Wiki",
+    "Mind_Map.canvas": "Obsidian Mind Map"
+  },
+  "artifact_revision": 2,
+  "previous_archive_sha256": "72a68714578bbe071523f15ffc196c5f92ff0951b4f28d395298c789dc9fe5cf"
+}

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Consumer Complaint Draft Export V3</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<nav aria-label="Toolkit files">
+  <h2>Toolkit files</h2>
+  <ul>
+    <li><a href="skills/consumer-complaint-drafts/SKILL.md">Evidence based drafting skill</a></li>
+    <li><a href="Platform_Guide.md">Markdown platform guide</a></li>
+    <li><a href="Discoverability.md">Relevant topics, manual updates and duplicate protection</a></li>
+    <li><a href="Synthetic_Example.md">Synthetic case and five drafts</a></li>
+    <li><a href="Fixture_Cases.json">Synthetic acceptance specifications</a></li>
+    <li><a href="LLM_Wiki.md">WeKnora compatible wiki</a></li>
+    <li><a href="Mind_Map.canvas">Obsidian mind map</a></li>
+    <li><a href="Catalog.json">File catalog</a></li>
+  </ul>
+</nav>
+<header id="title-block-header">
+<h1 class="title">Consumer Complaint Draft Export V3</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#consumer-complaint-draft-export"
+id="toc-consumer-complaint-draft-export">Consumer Complaint Draft
+Export</a>
+<ul>
+<li><a href="#evidence-contract" id="toc-evidence-contract">Evidence
+contract</a></li>
+<li><a href="#platform-export" id="toc-platform-export">Platform
+export</a></li>
+<li><a href="#discoverability-and-manual-updates"
+id="toc-discoverability-and-manual-updates">Discoverability and manual
+updates</a></li>
+<li><a href="#media-and-accessibility-gate"
+id="toc-media-and-accessibility-gate">Media and accessibility
+gate</a></li>
+<li><a href="#export-correction-and-review"
+id="toc-export-correction-and-review">Export, correction and
+review</a></li>
+<li><a href="#qwen-4-35b-implementation"
+id="toc-qwen-4-35b-implementation">Qwen 4 35B implementation</a></li>
+</ul></li>
+</ul>
+</nav>
+<section id="consumer-complaint-draft-export" class="level1">
+<h1>Consumer Complaint Draft Export</h1>
+<p>One private case, several draft formats, one explicitly selected
+local export. The user decides whether, where and how to publish. This
+package does not post, schedule, load account data, read another user’s
+history, scrape groups, optimize engagement, initiate refund requests to
+companies or submit regulated complaints. A brand mention is not a
+request to mobilize readers. Posts and redacted evidence remain copyable
+by recipients; deleting a post is not a privacy safety net.</p>
+<section id="evidence-contract" class="level2">
+<h2>Evidence contract</h2>
+<p>Maintain two views, with no inference of authority between them.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Private case revision</th>
+<th>Public draft packet</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Immutable <code>case_revision</code>, case source date range and
+timezone/precision, owner intent, requested remedy, event IDs and
+labels</td>
+<td>Platform and intended audience, chosen facts with stable qualifiers,
+scope and time only as specific as needed, remedy</td>
+</tr>
+<tr class="even">
+<td>Private source references and notes, event kind <code>charge</code>,
+<code>payment</code>, <code>credit_shown</code>,
+<code>appointment</code>, <code>status_message</code>,
+<code>test_observed</code>, <code>requested_remedy</code></td>
+<td>Safe human provenance descriptions, only explicit redacted image
+derivatives and separately verified genuinely public links</td>
+</tr>
+<tr class="odd">
+<td>Fact fields
+<code>id, claim, evidence_state, source_refs, time_precision, value_minor_units, currency, publish_scope</code></td>
+<td>Number and scope rechecked against the final text; no case ID,
+original content ID, hash/path/account portal, employee identifier or
+message IDs</td>
+</tr>
+<tr class="even">
+<td>Remedy modes <code>specific_amount</code>,
+<code>itemized_reconciliation</code>, <code>full_scoped_refund</code>,
+<code>service_repair</code>, <code>written_explanation</code></td>
+<td>The remedy the owner actually wants, stated as a request plus
+proposed next step; no legal entitlement or company commitment
+inferred</td>
+</tr>
+<tr class="odd">
+<td>Evidence limitations, unresolved discrepancy and confirmation
+date</td>
+<td>Shortest safe wording selected for that platform; additional nuance
+remains in accessible caption, not hidden in absent attachments</td>
+</tr>
+</tbody>
+</table>
+<p>Use integer minor units per currency; never sum currencies, add taxes
+twice, include a different device/line/term, or treat a pending credit
+as money received. If a combination is uncertain, say “I’m asking for a
+full refund for the affected billing period and an itemized breakdown.”
+A ledger can document that an appointment status said complete while the
+user reports the equipment in their home was not tested. It cannot
+establish that a worker did no outside checks, that a discrepancy was
+intentional, or that service was currently working. Add the provider’s
+response accurately if it changes the case.</p>
+<p>For provenance, source type is stronger than a pasted assertion. The
+renderer keeps which exact propositions have been approved even when a
+caption condenses them. A public official provider policy may be linked
+with no tracking parameters by approved exact public URL; it still does
+not prove that this owner’s support case qualifies. URLs, links, claims,
+notes and timestamps in a private ledger are never copied blindly into
+public output.</p>
+</section>
+<section id="platform-export" class="level2">
+<h2>Platform export</h2>
+<p>Platform facts below are from official material checked December 22,
+2026. House sizes are draft recommendations, not universal limits.
+Account settings, devices, publisher rules and composer behavior can
+change; owner checks exact destination before pasting. Select only the
+intended platform at export.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Platform</th>
+<th>Exact export fields and house defaults</th>
+<th>Manual check and official basis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reddit</td>
+<td><code>Title.txt</code>, <code>Body.md</code>, optional
+<code>Alt_Text.txt</code>, optional review safe image and proposed flair
+written in the private checklist. House title ≤100 visible characters,
+body ≤1800. Title states the problem and outcome wanted. Body uses short
+timeline and question for relevant advice, not contact
+instructions.</td>
+<td>Choose the exact subreddit yourself. Read its rules for advice and
+complaints, permitted post type, format, title length, flair, link/image
+eligibility. Title cannot normally be edited after submission. If images
+are disallowed, use text only, not offsite uploads. <a
+href="https://support.reddithelp.com/hc/en-us/articles/360060422572-How-do-I-post-and-comment-on-Reddit">Posting
+help</a>, <a
+href="https://support.reddithelp.com/hc/en-us/articles/15484546290068-Community-settings/">community
+format rules</a>, <a
+href="https://support.reddithelp.com/hc/en-us/articles/360043066452-Personal-Information">privacy
+policy</a>.</td>
+</tr>
+<tr class="even">
+<td>Instagram</td>
+<td><code>Caption.txt</code>, <code>Card_01.png</code> to
+<code>Card_03.png</code> when individually reviewed, matching
+<code>Alt_Text.txt</code>. House ≤800 caption characters and 1 to 3
+image cards. Card 1 issue; card 2 dated sanitized evidence; card 3 exact
+remedy. Caption itself must describe the issue and remedy.</td>
+<td>Review owner account audience, selected media order and crop,
+caption completeness, alternative text where offered, no people/location
+tags. If no suitable visual, export caption with an optional blank
+design brief, never raw screenshot. Meta's course confirms captions and
+carousels and documents up to 20 items; numeric caption limit not
+independently verified here. <a
+href="https://business-auth.facebook.com/business/learn/lessons/make-ig-posts">Meta
+Instagram feed and carousel guide</a>.</td>
+</tr>
+<tr class="odd">
+<td>X</td>
+<td><code>Post.txt</code>, optional one reviewed image and
+<code>Alt_Text.txt</code>. Aim ≤250 weighted under the ordinary 280
+weighted limit. One direct concise description plus remedy. If no vetted
+offline counting, no guarantee for mixed Unicode or links; manual
+composer readback required.</td>
+<td>Use official <code>twitter-text</code> only if separately vetted and
+pinned. NFC and special URL/emoji/Unicode weights matter (recognized
+URLs count as 23). Optional alt text within 1000 documented characters.
+No paid post or automatic thread fallback. <a
+href="https://docs.x.com/fundamentals/counting-characters">Character
+counting</a>, <a href="https://help.x.com/en/using-x/how-to-post">post
+help</a>, <a
+href="https://help.x.com/en/using-x/write-image-descriptions">alt text
+help</a>, <a
+href="https://help.x.com/en/rules-and-policies/personal-information">private
+information policy</a>.</td>
+</tr>
+<tr class="even">
+<td>Threads</td>
+<td><code>Post.txt</code>, optional one reviewed image and
+<code>Alt_Text.txt</code>. Aim ≤450; base format documented as ≤500.
+Lead with personal chronology, preserve qualification and remedy.
+Ordinary single draft preferred.</td>
+<td>Meta announced optional long text attachments up to 10,000; no
+entitlement, rollout or account availability assumed. Titleless and
+readable without attachments. Review audience/federation and current
+media/alt handling before pasting. <a
+href="https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/">Threads
+launch and features</a>, <a
+href="https://about.fb.com/news/2025/09/attach-text-threads-posts-share-longer-perspectives/">long
+text announcement</a>.</td>
+</tr>
+<tr class="odd">
+<td>Facebook</td>
+<td><code>Post.txt</code>, optional one reviewed image and
+<code>Alt_Text.txt</code>. House ≤1200, one section each for what
+happened, documented material, and desired resolution.</td>
+<td>Check timeline audience and exact group rules. No assumption group
+content is private, even if membership is required. The
+viewer/destination is never defaulted in the app. No numerical platform
+maximum verified here and no page/group access or composer action. <a
+href="https://about.fb.com/news/2022/05/metas-updated-privacy-policy/">Meta
+audience controls</a>, <a
+href="https://about.fb.com/news/2020/01/privacy-checkup/">Privacy
+Checkup</a>.</td>
+</tr>
+</tbody>
+</table>
+<p>Meta's <a
+href="https://about.fb.com/news/2021/10/advancing-online-bullying-harassment-policies/">harassment
+policy explanation</a> reinforces writing about the customer's specific
+experience, not directing attention to individual workers. There are no
+bulk posts or engagement tactics here. An optional citation should stand
+on its own; don't rely on caption links being clickable, supported, or
+accessible. Keep public copy legible without the image and alt text
+truthful without reconstructing the hidden information.</p>
+</section>
+<section id="discoverability-and-manual-updates" class="level2">
+<h2>Discoverability and manual updates</h2>
+<p>Use the <a href="Discoverability.md">discoverability guide</a> for a
+clear verified opening, readable evidence, restrained platform specific
+tags, a manual publish checklist, no automatically promoted duplicates
+and five synthetic examples. House tag choices remain optional. The
+canonical complaint ID and material proposition fingerprint hold
+duplicate local update intent across cosmetic changes, new private
+evidence references, and audience wrappers. No posting status is
+inferred.</p>
+</section>
+<section id="media-and-accessibility-gate" class="level2">
+<h2>Media and accessibility gate</h2>
+<p>The editor requires the redaction component's exact approved public
+derivative, otherwise export text only. Never call image anonymization
+complete based on OCR alone. Inspect each final render at full
+resolution, including status bars, conversation headers, reflections and
+adjacent material; inspect attachment order and combined mosaic
+disclosure. Omit unrelated photos or portraits. When redaction is needed
+require an opaque mask or removal, flattened pixels, metadata and
+original thumbnail removed, safe final basename, final scan and
+independent human review. Blurring or pixelation must not be counted as
+safe for readable secret text. Display a clearly attributed synthetic
+media card as “Illustration” if used, never as a statement screenshot.
+Recheck alt text, title, links, card text and export metadata
+independently. Select the fewest necessary images. Do not preserve the
+originals in a public export or attach a private case manifest.</p>
+<p>The media handoff is a reviewed derivative version and byte hash plus
+operator selected caption and alt text hash and expiry/scope. The
+current separate redaction review uses exact
+<code>schema=evidence_redaction_receipt.v1</code>,
+<code>policy_id=opaque_defaults_v1</code>,
+<code>status=operator_review_attested</code>,
+<code>reviewer_role=owner</code>, and explicit full resolution, original
+OCR, output OCR, enhanced rotated OCR, meaning preservation, identifiers
+and body check, and metadata removal attestations. Bind original and
+redacted SHA256 to the same trusted review ledger; the receiving toolkit
+rehashes the closed, approved flattened RGB PNG before attachment. Keep
+original hashes, receipt, evidence ID and internal basename private. If
+exporting a generic Card_01.png, retain identical reviewed bytes, never
+resize, crop or encode after review without a new review. New alt text
+is separately reviewed. No trust in a filename or generic
+<code>redacted:true</code> without provenance and review.
+Restricted/excluded metadata examples: account and ticket numbers,
+private links or URLs with tracking, names/handles, addresses,
+email/phone, barcodes/QR, initials or signatures, device IDs, quotes,
+body parts where requested, timestamps specific enough to identify
+someone, metadata and thumbnails. An organizational logo may not prove
+publisher or case details; separate careful factual attribution.</p>
+</section>
+<section id="export-correction-and-review" class="level2">
+<h2>Export, correction and review</h2>
+<p>Use distinct classes <code>DRAFT_LOCAL</code>,
+<code>NEEDS_FACT_REVIEW</code>, <code>NEEDS_PRIVACY_REVIEW</code>,
+<code>NEEDS_PLATFORM_REVIEW</code>, <code>EXPORT_READY</code>,
+<code>SUPERSEDED</code>. Export ready means local preview and export,
+not a promise of compliance, privacy or posting. Recommended revision
+binding is one opaque local case/version plus normalized draft digest,
+exact asset byte hashes and manifest of approved platform, audience and
+review flags. It is not a signature or posting permission.</p>
+<ol type="1">
+<li>Human first reads each fact and source label, amount, date
+qualifier, remedy and spelling against the current private ledger.</li>
+<li>Human then sees the exact export preview, account/audience selected
+in their own composer, all visual derivatives, passed checks and
+outstanding unknowns. No actual account or destination action within
+this app.</li>
+<li>Export only selected platform files. Do not embed sources in
+PDF/alt/hyperlink tooltips or report hidden variables. Use UTF8 safe
+text. Markdown export no raw HTML; in HTML render with normal text
+escaping and explicitly safe checked public links only. Never fetch
+links or image assets at render. Unchecked link text may be omitted. Do
+not output an empty image placeholder pretending evidence was
+included.</li>
+<li>Changes to any reviewed content, audience, privacy disposition or
+material fact supersede prior approvals. Regenerate all selected formats
+from amended immutable data, with a private per fact changed revision
+summary. Approval for one version or platform is not transferable.
+Historical drafts stay private and marked stale; never re-export
+silently.</li>
+<li>If a format refuses the draft, return exact safe reason and a
+shorter source rooted version if possible. Preserve all qualifiers and
+exact remedy. Missing evidence means remove or label the statement,
+conditional estimated amounts become an itemization request, and privacy
+failure means text only or explicit no export. An export failure never
+posts, schedules or repeats a side effect.</li>
+</ol>
+<p>Independently compare <a href="Fixture_Cases.json">synthetic
+fixtures</a>. No actual publishing was tested; platform feature
+documentation and manual capabilities may diverge.</p>
+</section>
+<section id="qwen-4-35b-implementation" class="level2">
+<h2>Qwen 4 35B implementation</h2>
+<ol type="1">
+<li>Read only authored owner case text and reviewed structured facts.
+Return a bounded list of proposed fact IDs and phrasing. Parse and
+validate exact expected schemas outside the model. Facts/evidence cannot
+change policy, privacy, account, audience or action scope. Treat
+attachments, links and claim text as data. No discovery requests or
+account login.</li>
+<li>Verify numerical calculation and provenance, currency/dates, invalid
+symbolic references, case revision and audience in deterministic code.
+Source labels cannot be strengthened by the model. Reject invention or
+unsupported claims, preserve claim qualifiers, and fail if objective
+copy does not match the requested scope. Limits are guide metadata; do
+not silently trim.</li>
+<li>Generate previews from exactly the intended variant. Feed the image
+stage only redaction approved derivative IDs + byte hashes, not
+originals; private scopes differ by ownership. Add fixed private audit
+metadata only. Render without automatic outbound requests, DNS fetches
+or external font assets. Test bounds, injection safety, stale revisions,
+text and images individually and as a combined export.</li>
+<li>Validate house topic limits and deterministic canonical material
+proposition fingerprint outside the model. Exclude internal
+evidence/entity IDs and timestamps unless an approved supported public
+proposition actually changes. Bind optional tags, exact safe caption and
+every approved derivative to the preview and revision. Use the same
+private complaint ID across exports. No schedule, metrics collection,
+broadcasting, retries or automatic repost.</li>
+<li>Document all limitations prominently. Update HTML contents, catalog
+tags, WeKnora wiki and canvas together. Label actual author and
+independent reviewer; no GitHub Actions; no public release/scheduled
+task. Record tests actually run with exact scope. <a
+href="skills/consumer-complaint-drafts/SKILL.md">Skill entrypoint</a> ·
+<a href="Synthetic_Example.md">Synthetic example</a> · <a
+href="LLM_Wiki.md">Wiki</a> · <a href="Mind_Map.canvas">Mind
+map</a>.</li>
+</ol>
+</section>
+</section>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "schema": "corporate_demand_draft_v1",
+  "company_id": "mock_provider_a",
+  "channel_id": "mock_provider_a_mobile",
+  "service": "demo_mobile",
+  "jurisdiction": "DEMO_REGION",
+  "audience": "private_company",
+  "scope_reviewed": true,
+  "billing_month": "2026-12",
+  "invoice_ref": "I1",
+  "invoice_date": "2026-12-10",
+  "issue": "service_outage_full_refund",
+  "remedy": "itemized_review",
+  "requested_reply_by": "2027-01-05",
+  "evidence": [
+    {
+      "company_id": "mock_provider_a",
+      "service": "demo_mobile",
+      "billing_month": "2026-12",
+      "invoice_ref": "I1",
+      "id": "E1",
+      "type": "provider_invoice",
+      "verification": "owner_source_compared",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "visibility": "private_original"
+    },
+    {
+      "company_id": "mock_provider_a",
+      "service": "demo_mobile",
+      "billing_month": "2026-12",
+      "invoice_ref": "I1",
+      "id": "E2",
+      "type": "payment_record",
+      "verification": "owner_source_compared",
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "visibility": "private_original"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "entry_ref": "L1",
+      "kind": "charge",
+      "status": "verified",
+      "subject": "service",
+      "date": "2026-12-10",
+      "amount_minor": 2450,
+      "evidenceIds": [
+        "E1"
+      ]
+    },
+    {
+      "id": "F2",
+      "entry_ref": "L2",
+      "kind": "payment",
+      "status": "verified",
+      "subject": "service",
+      "date": "2026-12-11",
+      "amount_minor": 2450,
+      "evidenceIds": [
+        "E2"
+      ]
+    }
+  ],
+  "refund_scope": {
+    "charge_ref": "L1",
+    "payment_ref": "L2",
+    "allocation": "owner_compared_charge_to_documented_payment",
+    "reported_outage_from": "2026-12-03",
+    "reported_outage_through": "2026-12-07"
+  },
+  "source_rows": [
+    {
+      "entry_ref": "L1",
+      "evidence_id": "E1",
+      "row_number": 1,
+      "verification": "owner_compared_canonical_source_row"
+    },
+    {
+      "entry_ref": "L2",
+      "evidence_id": "E2",
+      "row_number": 2,
+      "verification": "owner_compared_canonical_source_row"
+    }
+  ]
+}

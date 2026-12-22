@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "docs/PROSE_AND_POST_WRITING.md",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "examples",
+      "type": "file",
+      "file": "docs/examples/SYNTHETIC_WRITING_EXAMPLES.md",
+      "x": 410,
+      "y": 0,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "skill",
+      "type": "file",
+      "file": "skills/Consumer_Retribution_Writing/SKILL.md",
+      "x": 820,
+      "y": 0,
+      "width": 360,
+      "height": 180
+    },
+    {
+      "id": "workflow",
+      "type": "file",
+      "file": "docs/WORKFLOW.md",
+      "x": 1230,
+      "y": 0,
+      "width": 360,
+      "height": 180
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_examples",
+      "fromNode": "guide",
+      "toNode": "examples"
+    },
+    {
+      "id": "edge_skill",
+      "fromNode": "guide",
+      "toNode": "skill"
+    },
+    {
+      "id": "edge_workflow",
+      "fromNode": "guide",
+      "toNode": "workflow"
+    }
+  ]
+}

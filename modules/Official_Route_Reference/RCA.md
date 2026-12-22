@@ -1,0 +1,3 @@
+# Why venue and filing mistakes occur
+
+A general consumer directory is not an intake, and an intake is not a court or substitute for counsel. Similar account or product labels can route to the wrong organization. Terms, complaint content sharing, and response periods can differ. A shown state, alert or approval is not a receipt, and a validation error may follow an already saved action. Keep the private reviewed fact map, current official source, exact selected audience, latest case state and confirmed owner receipt separate. An uncertain submit is a readback problem, not an instruction to repeat the submit.

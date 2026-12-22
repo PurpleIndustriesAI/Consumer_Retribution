@@ -1,0 +1,2 @@
+# Already installed for synthetic validation. No automatic install. Review the exact dependency separately before real evidence.
+Pillow==13.0.0

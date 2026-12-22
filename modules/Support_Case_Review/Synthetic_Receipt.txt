@@ -1,0 +1,37 @@
+test_exact_owner_approval_is_for_manual_review (Test_Review_States.CaseTests.test_exact_owner_approval_is_for_manual_review) ... ok
+test_indeterminate_or_expired_identity_never_reconciles (Test_Review_States.CaseTests.test_indeterminate_or_expired_identity_never_reconciles) ... ok
+test_mismatched_or_unsolicited_receipts_hold (Test_Review_States.CaseTests.test_mismatched_or_unsolicited_receipts_hold) ... ok
+test_multiple_recipients_are_not_a_scope (Test_Review_States.CaseTests.test_multiple_recipients_are_not_a_scope) ... ok
+test_no_approval_is_not_a_permission (Test_Review_States.CaseTests.test_no_approval_is_not_a_permission) ... ok
+test_non_official_route_holds (Test_Review_States.CaseTests.test_non_official_route_holds) ... ok
+test_official_receipt_matches_and_never_reopens_send (Test_Review_States.CaseTests.test_official_receipt_matches_and_never_reopens_send) ... ok
+test_plain_message_assertion_is_not_review (Test_Review_States.CaseTests.test_plain_message_assertion_is_not_review) ... ok
+test_read_review_is_scoped_to_one_case (Test_Review_States.CaseTests.test_read_review_is_scoped_to_one_case) ... ok
+test_reject_unsafe_draft_construction_inputs (Test_Review_States.CaseTests.test_reject_unsafe_draft_construction_inputs) ... ok
+test_revised_body_requires_new_exact_approval (Test_Review_States.CaseTests.test_revised_body_requires_new_exact_approval) ... ok
+test_revoked_and_expired_approval_hold (Test_Review_States.CaseTests.test_revoked_and_expired_approval_hold) ... ok
+test_revoked_and_expired_grants_hold (Test_Review_States.CaseTests.test_revoked_and_expired_grants_hold) ... ok
+test_same_revision_changed_bytes_do_not_match_old_approval (Test_Review_States.CaseTests.test_same_revision_changed_bytes_do_not_match_old_approval) ... ok
+test_source_text_and_ordered_bytes_are_not_same_authority (Test_Review_States.CaseTests.test_source_text_and_ordered_bytes_are_not_same_authority) ... ok
+test_stale_revision_holds (Test_Review_States.CaseTests.test_stale_revision_holds) ... ok
+test_template_policy_draft_cannot_be_edited (Test_Review_States.CaseTests.test_template_policy_draft_cannot_be_edited) ... ok
+test_template_policy_has_exact_recipient_and_intent (Test_Review_States.CaseTests.test_template_policy_has_exact_recipient_and_intent) ... ok
+test_template_policy_requires_current_official_policy_revision (Test_Review_States.CaseTests.test_template_policy_requires_current_official_policy_revision) ... ok
+test_template_policy_still_manual_only (Test_Review_States.CaseTests.test_template_policy_still_manual_only) ... ok
+test_text_cannot_claim_an_official_connection (Test_Review_States.CaseTests.test_text_cannot_claim_an_official_connection) ... ok
+test_uncertain_effect_cannot_take_either_approval_path (Test_Review_States.CaseTests.test_uncertain_effect_cannot_take_either_approval_path) ... ok
+test_unsupported_connection_and_each_barrier_hold (Test_Review_States.CaseTests.test_unsupported_connection_and_each_barrier_hold) ... ok
+test_wrong_account_holds (Test_Review_States.CaseTests.test_wrong_account_holds) ... ok
+test_wrong_case_holds (Test_Review_States.CaseTests.test_wrong_case_holds) ... ok
+test_wrong_recipient_holds (Test_Review_States.CaseTests.test_wrong_recipient_holds) ... ok
+test_changed_candidate_and_regressions_must_return_for_review (Test_Review_States.LearningTests.test_changed_candidate_and_regressions_must_return_for_review) ... ok
+test_exact_reviewed_generic_lesson_eligible_for_human_edit (Test_Review_States.LearningTests.test_exact_reviewed_generic_lesson_eligible_for_human_edit) ... ok
+test_missing_owner_review_or_unverified_fixtures_hold (Test_Review_States.LearningTests.test_missing_owner_review_or_unverified_fixtures_hold) ... ok
+test_nonconsecutive_revision_cannot_skip (Test_Review_States.LearningTests.test_nonconsecutive_revision_cannot_skip) ... ok
+test_stale_skill_version_cannot_overwrite (Test_Review_States.LearningTests.test_stale_skill_version_cannot_overwrite) ... ok
+test_untrusted_ticket_text_cannot_become_a_lesson (Test_Review_States.LearningTests.test_untrusted_ticket_text_cannot_become_a_lesson) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests
+
+OK

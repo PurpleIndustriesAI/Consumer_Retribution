@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "guide",
+      "type": "file",
+      "file": "README.md",
+      "x": 0,
+      "y": 0,
+      "width": 325,
+      "height": 225
+    },
+    {
+      "id": "operator",
+      "type": "file",
+      "file": "Operator_Guide.md",
+      "x": 420,
+      "y": 0,
+      "width": 325,
+      "height": 225
+    },
+    {
+      "id": "diagrams",
+      "type": "file",
+      "file": "State_Diagrams.html",
+      "x": 840,
+      "y": 0,
+      "width": 325,
+      "height": 225
+    },
+    {
+      "id": "case",
+      "type": "file",
+      "file": "Review_States.py",
+      "x": 0,
+      "y": 320,
+      "width": 325,
+      "height": 225
+    },
+    {
+      "id": "tests",
+      "type": "file",
+      "file": "Test_Review_States.py",
+      "x": 420,
+      "y": 320,
+      "width": 325,
+      "height": 225
+    },
+    {
+      "id": "wiki",
+      "type": "file",
+      "file": "LLM_Wiki.md",
+      "x": 840,
+      "y": 320,
+      "width": 325,
+      "height": 225
+    }
+  ],
+  "edges": [
+    {
+      "id": "overview",
+      "fromNode": "guide",
+      "fromSide": "right",
+      "toNode": "operator",
+      "toSide": "left",
+      "label": "Scope and owner review"
+    },
+    {
+      "id": "workflow",
+      "fromNode": "operator",
+      "fromSide": "right",
+      "toNode": "diagrams",
+      "toSide": "left",
+      "label": "Ticket and learning states"
+    },
+    {
+      "id": "contract",
+      "fromNode": "case",
+      "fromSide": "right",
+      "toNode": "tests",
+      "toSide": "left",
+      "label": "Synthetic regression"
+    },
+    {
+      "id": "terms",
+      "fromNode": "tests",
+      "fromSide": "right",
+      "toNode": "wiki",
+      "toSide": "left",
+      "label": "Evidence vocabulary"
+    }
+  ]
+}

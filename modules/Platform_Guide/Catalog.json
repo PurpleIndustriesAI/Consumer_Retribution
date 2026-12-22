@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "model": "Astra 6.2",
+  "stage": "private_source_review",
+  "files": [
+    {
+      "path": "CLIENT_COMMAND.txt",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Catalog.json",
+      "category": "catalog",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Detect_Role.ps1",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Detect_Role.sh",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Discoverability.md",
+      "category": "editorial and safeguarding",
+      "tags": [
+        "discoverability",
+        "dedupe",
+        "manual_export"
+      ]
+    },
+    {
+      "path": "Fixture_Cases.json",
+      "category": "test specifications",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "HOST_COMMAND.txt",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "INDEX.html",
+      "category": "navigation",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "LLM_Wiki.md",
+      "category": "knowledge",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Mind_Map.canvas",
+      "category": "navigation",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Platform_Guide.md",
+      "category": "design",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "RCA.md",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "ROLLBACK.md",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "category": "checksums",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Synthetic_Example.md",
+      "category": "synthetic example",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "VERIFY.md",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "Verify_Review.py",
+      "category": "operator notes or verification",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    },
+    {
+      "path": "skills/consumer-complaint-drafts/SKILL.md",
+      "category": "operator skill",
+      "tags": [
+        "consumer_complaint",
+        "privacy",
+        "draft_only"
+      ]
+    }
+  ],
+  "version": 3
+}

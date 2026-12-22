@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "type": "file",
+      "file": "START_HERE.md",
+      "x": 0,
+      "y": 0,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "2",
+      "type": "file",
+      "file": "REVIEW.md",
+      "x": 400,
+      "y": 0,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "3",
+      "type": "file",
+      "file": "AUTHORITY.md",
+      "x": 800,
+      "y": 0,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "4",
+      "type": "file",
+      "file": "DESIGN.md",
+      "x": 0,
+      "y": 245,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "5",
+      "type": "file",
+      "file": "ACCEPTANCE.json",
+      "x": 400,
+      "y": 245,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "6",
+      "type": "file",
+      "file": "QWEN.md",
+      "x": 800,
+      "y": 245,
+      "width": 350,
+      "height": 200
+    },
+    {
+      "id": "7",
+      "type": "file",
+      "file": "Wiki/Home.md",
+      "x": 0,
+      "y": 490,
+      "width": 350,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "2E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "2",
+      "toSide": "left"
+    },
+    {
+      "id": "3E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "3",
+      "toSide": "left"
+    },
+    {
+      "id": "4E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "4",
+      "toSide": "left"
+    },
+    {
+      "id": "5E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "5",
+      "toSide": "left"
+    },
+    {
+      "id": "6E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "6",
+      "toSide": "left"
+    },
+    {
+      "id": "7E",
+      "fromNode": "1",
+      "fromSide": "right",
+      "toNode": "7",
+      "toSide": "left"
+    }
+  ]
+}

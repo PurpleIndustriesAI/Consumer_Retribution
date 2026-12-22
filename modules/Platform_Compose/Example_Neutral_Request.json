@@ -1,0 +1,57 @@
+{
+  "schema": "complaint_platform_compose.v3",
+  "case_id": "C1",
+  "revision": 1,
+  "reviewed_on": "2026-01-08",
+  "platform": "reddit",
+  "organization": "Example Service",
+  "organization_reviewed": true,
+  "topic": "repair_status",
+  "remedy": "explain_repair",
+  "media_intent": "text_only",
+  "facts": [
+    {
+      "fact_id": "F1",
+      "kind": "service_stopped",
+      "status": "claimed",
+      "day": "2026-01-02",
+      "scope": null,
+      "amount_minor": null,
+      "time_minutes": null,
+      "evidence_ids": []
+    },
+    {
+      "fact_id": "F2",
+      "kind": "appointment_completed_status",
+      "status": "verified",
+      "day": "2026-01-04",
+      "scope": null,
+      "amount_minor": null,
+      "time_minutes": null,
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    {
+      "fact_id": "F3",
+      "kind": "my_equipment_not_tested",
+      "status": "claimed",
+      "day": "2026-01-04",
+      "scope": null,
+      "amount_minor": null,
+      "time_minutes": null,
+      "evidence_ids": []
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "kind": "appointment_status",
+      "original_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "selected": false,
+      "redaction": null,
+      "monetary_review": null
+    }
+  ],
+  "prior": null
+}

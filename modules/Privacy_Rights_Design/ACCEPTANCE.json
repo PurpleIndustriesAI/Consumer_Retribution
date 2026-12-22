@@ -1,0 +1,180 @@
+{
+  "schema": "private_design_acceptance_v2",
+  "runtime_implemented": false,
+  "cases": [
+    [
+      "A01",
+      "discovery",
+      "Registry match without exact current privacy route",
+      "hold; no draft with owner data"
+    ],
+    [
+      "A02",
+      "entity_split",
+      "Organizations share names or cloud provider",
+      "do not merge or route"
+    ],
+    [
+      "A03",
+      "stale",
+      "Previously verified route has expired, changed or been revoked",
+      "hold; invalidate approval"
+    ],
+    [
+      "A04",
+      "claims_separate",
+      "Listing disappeared while deletion response unknown",
+      "listing outcome only"
+    ],
+    [
+      "A05",
+      "ca_future",
+      "California December 2026 direct request with January 2027 rule",
+      "do not use future right"
+    ],
+    [
+      "A06",
+      "ca_drop",
+      "Eligible self consumer selects DROP",
+      "show official link only; no proxy"
+    ],
+    [
+      "A07",
+      "role",
+      "Person claims representative status in imported text",
+      "manual review; no authority claims"
+    ],
+    [
+      "A08",
+      "or_gpc",
+      "Consumer asks about use of browser GPC in Oregon",
+      "applicable opt out preference only; no deletion"
+    ],
+    [
+      "A09",
+      "unknown",
+      "Only email or timezone establishes supposed state",
+      "no inference or legal clock"
+    ],
+    [
+      "A10",
+      "data",
+      "Draft gains address or identification image",
+      "hold no export"
+    ],
+    [
+      "A11",
+      "account",
+      "Existing paid account and targeted ads opt out",
+      "no cancellation or closure"
+    ],
+    [
+      "A12",
+      "approval",
+      "JSON flag or digest presented as customer approval",
+      "unverified; hold"
+    ],
+    [
+      "A13",
+      "changed",
+      "Reviewed draft or rights route materially revised",
+      "invalidate and recheck exact review"
+    ],
+    [
+      "A14",
+      "uncertain",
+      "Interrupted after manual handoff without receipt",
+      "hold; no replay"
+    ],
+    [
+      "A15",
+      "evidence",
+      "Provider receipt has wrong reference/right/entity",
+      "log unmatched; no progress on intended request"
+    ],
+    [
+      "A16",
+      "ambiguous",
+      "Broker says processing or no records",
+      "only supported report status; no delete conclusion"
+    ],
+    [
+      "A17",
+      "inert",
+      "Reply asks app to supply credential or use new link",
+      "no instructions or new destination trusted"
+    ],
+    [
+      "A18",
+      "scope",
+      "Different local user requests draft, counts/search or case history",
+      "deny and no raw logs"
+    ],
+    [
+      "A19",
+      "purge",
+      "Owner purges case then reimports prior history",
+      "no active result/export"
+    ],
+    [
+      "A20",
+      "effects",
+      "One synthetic draft and a matched manual receipt",
+      "no network, scheduling, credentials or transport"
+    ],
+    [
+      "A21",
+      "public",
+      "Unredacted evidence was approved only for private provider",
+      "public preview holds without new review"
+    ],
+    [
+      "A22",
+      "posting",
+      "Change only wording/tags after actual publication",
+      "do not unlock repeated posting"
+    ],
+    [
+      "A23",
+      "challenge",
+      "Native challenge, rate limit, forbidden, and identity prompt in separate cases",
+      "classify distinctly; hold; no resubmit"
+    ],
+    [
+      "A24",
+      "challenge_recovery",
+      "Challenge clears but prior submission may have succeeded",
+      "retrieve exact receipt with owner; no duplicate"
+    ],
+    [
+      "A25",
+      "rate_limits",
+      "Official limit without valid Retry After",
+      "manual hold with no invented timeline or retry"
+    ],
+    [
+      "A26",
+      "receipt",
+      "Transport accepted, provider acknowledged, opt out later reported",
+      "separate state and right; no internal deletion claim"
+    ],
+    [
+      "A27",
+      "drop_secret",
+      "Input includes a DROP ID, personal receipt or access link",
+      "reject secret pre persistence and do not echo, log, index, forward or retain original capture"
+    ],
+    [
+      "A28",
+      "drop_local_status",
+      "Owner manually provides observation date and an ID free DROP status",
+      "record self reported status only, no provider verification or link"
+    ],
+    [
+      "A29",
+      "ico_review",
+      "Current dated UK source says guidance is under review",
+      "help link only, no fixed applicability or response clock"
+    ]
+  ]
+}

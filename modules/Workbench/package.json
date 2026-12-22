@@ -1,0 +1,13 @@
+{
+  "name": "consumer-retribution-workbench",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Explicit private local complaint drafting and review staging. Public release is held.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

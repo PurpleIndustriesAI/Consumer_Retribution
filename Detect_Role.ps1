@@ -1,0 +1,3 @@
+Write-Output 'ROLE=SOURCE_REVIEW'
+Write-Output 'HOST_SERVICE=ABSENT'
+Write-Output 'PUBLIC_EXPORT=HELD'

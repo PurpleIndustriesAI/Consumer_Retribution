@@ -1,0 +1,2 @@
+# Optional for screenshot and redaction utilities. Use only a separately reviewed local environment.
+Pillow==13.0.0

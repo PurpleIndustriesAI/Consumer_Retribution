@@ -1,0 +1,2 @@
+python verify.py
+Read only package verification. No host installation, service or credentials.
