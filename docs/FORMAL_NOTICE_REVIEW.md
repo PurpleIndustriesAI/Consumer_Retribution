@@ -35,3 +35,5 @@ Use this guide to analyze the facts and prepare one claimant's private draft. An
 2. Draft one calm first person notice with dated facts, itemized amounts, evidence references and practical remedies. Use a neutral phrase such as “The invoice includes a line the chat said would not apply” and request reconciliation. Avoid a denial repeated in different words.
 3. Review the exact text, claimant, verified route, attachments and timing with the claimant. An approval for ordinary support or a previous version does not apply to this draft. Pause when wording, scope, destination or attachments change.
 4. Produce a draft and private readback only. Do not send, enroll, file, publish, retry, coordinate a mass notice, generate evidence or put real values in a fixture. Keep the public guide and private case separate.
+
+For factual advocacy, use [Client Advocacy and Strategic Alignment](Client_Advocacy/START_HERE.md). Keep private risk notes separate from the proposed notice. Preserve complete relevant terms, required disclosures and the independent route and timing checks above.

@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "standard",
+      "type": "file",
+      "x": 0,
+      "y": 0,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/Client_Advocacy_and_Strategic_Alignment.md"
+    },
+    {
+      "id": "sources",
+      "type": "file",
+      "x": 310,
+      "y": 0,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/Primary_Sources.md"
+    },
+    {
+      "id": "examples",
+      "type": "file",
+      "x": 620,
+      "y": 0,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/examples/Fictional_Exhibit_Workbook.md"
+    },
+    {
+      "id": "limits",
+      "type": "file",
+      "x": 0,
+      "y": 180,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/LIMITATIONS.md"
+    },
+    {
+      "id": "qwen",
+      "type": "file",
+      "x": 310,
+      "y": 180,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/Qwen4_35B.md"
+    },
+    {
+      "id": "verify",
+      "type": "file",
+      "x": 620,
+      "y": 180,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/VERIFY.md"
+    },
+    {
+      "id": "wiki",
+      "type": "file",
+      "x": 310,
+      "y": 360,
+      "width": 260,
+      "height": 115,
+      "file": "docs/Client_Advocacy/LLM_Wiki.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge1",
+      "fromNode": "standard",
+      "fromSide": "right",
+      "toNode": "sources",
+      "toSide": "left"
+    },
+    {
+      "id": "edge2",
+      "fromNode": "sources",
+      "fromSide": "right",
+      "toNode": "examples",
+      "toSide": "left"
+    },
+    {
+      "id": "edge3",
+      "fromNode": "standard",
+      "fromSide": "right",
+      "toNode": "limits",
+      "toSide": "left"
+    },
+    {
+      "id": "edge4",
+      "fromNode": "standard",
+      "fromSide": "right",
+      "toNode": "qwen",
+      "toSide": "left"
+    },
+    {
+      "id": "edge5",
+      "fromNode": "qwen",
+      "fromSide": "right",
+      "toNode": "verify",
+      "toSide": "left"
+    },
+    {
+      "id": "edge6",
+      "fromNode": "verify",
+      "fromSide": "right",
+      "toNode": "wiki",
+      "toSide": "left"
+    },
+    {
+      "id": "edge7",
+      "fromNode": "examples",
+      "fromSide": "right",
+      "toNode": "verify",
+      "toSide": "left"
+    }
+  ]
+}

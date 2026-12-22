@@ -14,3 +14,5 @@ scope: synthetic source release
 [Workflow](WORKFLOW.md), [Qwen4 35B](Qwen4_35B.md), [prose and post writing](PROSE_AND_POST_WRITING.md), [formal escalation](FORMAL_ESCALATION.md), [plain escalation email](PLAIN_ESCALATION_EMAIL.md), [per recipient email failure](SMTP_BOUNCE_SIZE_REVIEW.md), [synthetic examples](examples/SYNTHETIC_WRITING_EXAMPLES.md), [HTML contents](INDEX.html), [mind map](Mind_Map.canvas), [limits](../SECURITY.md).
 
 [Individual Notice of Claim review](FORMAL_NOTICE_REVIEW.md): contract applicability, separate support and formal routes, private evidence and claimant review. [Static checks](FORMAL_NOTICE_CHECKS.md) and [fictional notice](examples/SYNTHETIC_NOTICE_REVIEW.md) contain no real case details.
+
+[Client advocacy](Client_Advocacy/LLM_Wiki.md): retain operative terms and required disclosures, and keep private risk notes separate from a truthful external draft. The fixture package does not send or file.

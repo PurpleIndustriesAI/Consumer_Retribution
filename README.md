@@ -30,3 +30,5 @@ The tools are separate components. Privacy Rights is a documented design only. T
 [MIT License](LICENSE) · [Dependency notice](NOTICE.md) · [Qwen4 35B implementation guide](docs/Qwen4_35B.md) · [Agent skill](skills/Consumer_Retribution/SKILL.md) · [Prose and post writing](docs/PROSE_AND_POST_WRITING.md) · [Plain escalation email](docs/PLAIN_ESCALATION_EMAIL.md) · [Formal escalation](docs/FORMAL_ESCALATION.md) · [Message size rejection](docs/SMTP_BOUNCE_SIZE_REVIEW.md)
 
 [Individual Notice of Claim review](docs/FORMAL_NOTICE_REVIEW.md): distinguish a governed dispute notice from ordinary support, verify version and timing, then build a private individual draft.
+
+[Client Advocacy and Strategic Alignment](docs/Client_Advocacy/START_HERE.md): evidence led legal review, truthful external drafts, distinct private risk notes and required disclosures.

@@ -17,3 +17,5 @@ For a concise private complaint, use [plain escalation email](PLAIN_ESCALATION_E
 Use [message size rejection](SMTP_BOUNCE_SIZE_REVIEW.md) as a neutral delivery readback case. Hold the retry, record the confirmed recipient failure separately from CC and request exact changed draft review.
 
 For a formal dispute notice, distinguish the ordinary support route from the contract specific route. Use [individual notice review](FORMAL_NOTICE_REVIEW.md) and its [fictional case](examples/SYNTHETIC_NOTICE_REVIEW.md). Confirm effective agreement, customer class, disputed facts, invoice math and timing triggers separately. Hold real account data and documents in the claimant's private workspace. Verify the exact draft with the claimant; do not contact, file or browse their case.
+
+For legal advocacy use the [Client Advocacy Qwen 4 35B walkthrough](Client_Advocacy/Qwen4_35B.md). Preserve full applicable conditions and the existing notice gate. Separate private risk notes from the external draft, hold uncertain authority or disclosure requirements, and show the exact proposed output before any separate approval.

@@ -107,6 +107,15 @@
       "y": 460,
       "width": 335,
       "height": 170
+    },
+    {
+      "id": "client_advocacy",
+      "type": "file",
+      "file": "docs/Client_Advocacy/Mind_Map.canvas",
+      "x": 2050,
+      "y": 695,
+      "width": 335,
+      "height": 170
     }
   ],
   "edges": [
@@ -164,6 +173,16 @@
       "id": "edge_formal_notice",
       "fromNode": "formal_escalation",
       "toNode": "formal_notice"
+    },
+    {
+      "id": "edge_client_advocacy_notice",
+      "fromNode": "formal_notice",
+      "toNode": "client_advocacy"
+    },
+    {
+      "id": "edge_client_advocacy_escalation",
+      "fromNode": "formal_escalation",
+      "toNode": "client_advocacy"
     }
   ]
 }
