@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/Gallery_QA.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/VERIFY.md",
+      "x": 380,
+      "y": 0,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/Fixture_Cases.json",
+      "x": 760,
+      "y": 0,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/Qwen4_35B.md",
+      "x": 0,
+      "y": 200,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/INDEX.html",
+      "x": 380,
+      "y": 200,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/LLM_Wiki.md",
+      "x": 760,
+      "y": 200,
+      "width": 340,
+      "height": 150
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "toNode": "n1",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n0",
+      "toNode": "n2",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n0",
+      "toNode": "n3",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n0",
+      "toNode": "n4",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n0",
+      "toNode": "n5",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ]
+}

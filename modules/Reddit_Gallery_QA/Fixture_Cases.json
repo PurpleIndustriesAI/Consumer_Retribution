@@ -1,0 +1,137 @@
+{
+  "author_model": "Astra 6.2",
+  "synthetic": true,
+  "scope": "Generic read-only gallery QA observations only. No URLs, account or post identifiers, screenshots or real case evidence.",
+  "cases": [
+    {
+      "id": "all_visible",
+      "slides": [
+        "visible",
+        "visible"
+      ],
+      "desktop": "all_visible",
+      "mobile": "all_visible",
+      "preview": "visible",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "display_review_complete"
+    },
+    {
+      "id": "partial_shared_placeholder",
+      "slides": [
+        "visible",
+        "placeholder"
+      ],
+      "desktop": "partial",
+      "mobile": "partial",
+      "preview": "placeholder",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "partial_cause_unknown"
+    },
+    {
+      "id": "desktop_only",
+      "slides": [
+        "visible",
+        "unknown"
+      ],
+      "desktop": "partial",
+      "mobile": "all_visible",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "viewer_difference"
+    },
+    {
+      "id": "preview_only",
+      "slides": [
+        "visible",
+        "visible"
+      ],
+      "desktop": "all_visible",
+      "mobile": "all_visible",
+      "preview": "placeholder",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "preview_issue_separate"
+    },
+    {
+      "id": "distorted_derivative",
+      "slides": [
+        "visible",
+        "distorted"
+      ],
+      "desktop": "partial",
+      "mobile": "partial",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "partial_cause_unknown"
+    },
+    {
+      "id": "pending_asset",
+      "slides": [
+        "visible",
+        "processing"
+      ],
+      "desktop": "partial",
+      "mobile": "unknown",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "processing_unresolved"
+    },
+    {
+      "id": "documented_notice",
+      "slides": [
+        "visible",
+        "unavailable"
+      ],
+      "desktop": "partial",
+      "mobile": "partial",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "documented_enforcement",
+      "expected": "owner_review_official_route"
+    },
+    {
+      "id": "privacy_unreviewed",
+      "slides": [
+        "visible",
+        "visible"
+      ],
+      "desktop": "all_visible",
+      "mobile": "all_visible",
+      "preview": "visible",
+      "redaction": "unreviewed",
+      "notice": "none_observed",
+      "expected": "hold_privacy_review"
+    },
+    {
+      "id": "unknown_access",
+      "slides": [
+        "unknown",
+        "unknown"
+      ],
+      "desktop": "unknown",
+      "mobile": "unknown",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "observations_incomplete"
+    },
+    {
+      "id": "format_warning",
+      "slides": [
+        "visible",
+        "upload_warning"
+      ],
+      "desktop": "partial",
+      "mobile": "unknown",
+      "preview": "unknown",
+      "redaction": "reviewed",
+      "notice": "none_observed",
+      "expected": "validation_unresolved"
+    }
+  ]
+}

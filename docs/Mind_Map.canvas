@@ -116,6 +116,15 @@
       "y": 695,
       "width": 335,
       "height": 170
+    },
+    {
+      "id": "reddit_gallery_qa",
+      "type": "file",
+      "file": "modules/Reddit_Gallery_QA/INDEX.html",
+      "x": 1140,
+      "y": 750,
+      "width": 335,
+      "height": 170
     }
   ],
   "edges": [
@@ -183,6 +192,13 @@
       "id": "edge_client_advocacy_escalation",
       "fromNode": "formal_escalation",
       "toNode": "client_advocacy"
+    },
+    {
+      "id": "reddit_gallery_qa_edge",
+      "fromNode": "home",
+      "toNode": "reddit_gallery_qa",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }

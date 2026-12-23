@@ -16,3 +16,7 @@ scope: synthetic source release
 [Individual Notice of Claim review](FORMAL_NOTICE_REVIEW.md): contract applicability, separate support and formal routes, private evidence and claimant review. [Static checks](FORMAL_NOTICE_CHECKS.md) and [fictional notice](examples/SYNTHETIC_NOTICE_REVIEW.md) contain no real case details.
 
 [Client advocacy](Client_Advocacy/LLM_Wiki.md): retain operative terms and required disclosures, and keep private risk notes separate from a truthful external draft. The fixture package does not send or file.
+
+## Reddit gallery display QA
+
+[Gallery display review](../modules/Reddit_Gallery_QA/INDEX.html) separates individual slide display, partial gallery issues, link preview health, privacy review and official support evidence. No actual platform cause or account action is implied.
