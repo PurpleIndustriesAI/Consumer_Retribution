@@ -1,0 +1,55 @@
+{
+  "schema": "fictional_derivative_privacy_acceptance.v1",
+  "scope": "synthetic_metadata_only",
+  "cases": [
+    {
+      "name": "faint_mirrored_print",
+      "description": "Fictional receipt exported pixels contain faint mirrored markings; whole affected region needs opaque masking or removal.",
+      "initial": {
+        "final_pixels": "risk_present",
+        "whole_region": "unreviewed",
+        "exact_manifest": "satisfied",
+        "hashes": "satisfied",
+        "retained_objects": "absent",
+        "attachments": "absent",
+        "metadata": "absent",
+        "independent_review": "unreviewed"
+      },
+      "revised": {
+        "final_pixels": "satisfied",
+        "whole_region": "satisfied",
+        "exact_manifest": "satisfied",
+        "hashes": "satisfied",
+        "retained_objects": "absent",
+        "attachments": "absent",
+        "metadata": "absent",
+        "independent_review": "satisfied"
+      }
+    },
+    {
+      "name": "covered_generic_pdf_mark",
+      "description": "Fictional covered PDF mark has retained object risk; visual cover alone is not acceptance.",
+      "initial": {
+        "final_pixels": "satisfied",
+        "whole_region": "satisfied",
+        "exact_manifest": "satisfied",
+        "hashes": "satisfied",
+        "retained_objects": "risk_present",
+        "attachments": "unreviewed",
+        "metadata": "unreviewed",
+        "independent_review": "satisfied"
+      },
+      "revised": {
+        "final_pixels": "satisfied",
+        "whole_region": "satisfied",
+        "exact_manifest": "satisfied",
+        "hashes": "satisfied",
+        "retained_objects": "absent",
+        "attachments": "absent",
+        "metadata": "absent",
+        "independent_review": "satisfied"
+      }
+    }
+  ],
+  "evaluation": "A fixed case must satisfy final pixels, whole region, exact manifest, hashes and independent review, with retained objects, attachments and metadata absent. Anything missing, uncertain or risky stays held. Complete fictional metadata still requires actual authorized manual evidence review before any release."
+}

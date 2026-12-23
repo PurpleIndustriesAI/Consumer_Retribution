@@ -53,6 +53,24 @@
       "y": 250,
       "width": 360,
       "height": 185
+    },
+    {
+      "id": "derivative-privacy",
+      "type": "file",
+      "file": "Derivative_Privacy_Acceptance.md",
+      "x": 0,
+      "y": 500,
+      "width": 360,
+      "height": 185
+    },
+    {
+      "id": "derivative-fixtures",
+      "type": "file",
+      "file": "Derivative_Privacy_Fixtures.json",
+      "x": 420,
+      "y": 500,
+      "width": 360,
+      "height": 185
     }
   ],
   "edges": [
@@ -80,6 +98,21 @@
       "id": "e4",
       "fromNode": "checks",
       "toNode": "handoff"
+    },
+    {
+      "id": "e5",
+      "fromNode": "redaction",
+      "toNode": "derivative-privacy"
+    },
+    {
+      "id": "e6",
+      "fromNode": "derivative-privacy",
+      "toNode": "derivative-fixtures"
+    },
+    {
+      "id": "e7",
+      "fromNode": "derivative-fixtures",
+      "toNode": "checks"
     }
   ]
 }
